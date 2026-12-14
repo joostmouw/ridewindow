@@ -15,3 +15,5 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+**Maintenance:** the "Supabase keep-warm (free tier anti-pause)" GitHub workflow must stay enabled, or the free-tier Supabase project pauses. Re-enable it from the Actions tab if GitHub disables it (checked 14 Dec 2026).
